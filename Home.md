@@ -1,3 +1,5 @@
+NOTE: from now on I will be using the RCOS observatory blog to document my work. It can be [found here](https://rcos.io/projects/swood456/tinkerr/blog)
+
 Welcome to the Tinkerr wiki!
 
 # Development:
