@@ -6,5 +6,5 @@
 * [Element Activity](https://github.com/swood456/Tinkerr/wiki/Element-Activity)
 
 # Database
-* Database setup
+* [Database setup](https://github.com/swood456/Tinkerr/wiki/Database-Setup)
 * Database add and search functions
