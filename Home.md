@@ -4,3 +4,7 @@
 * [Search Activity](https://github.com/swood456/Tinkerr/wiki/Search-Activity)
 * [Browse Activity](https://github.com/swood456/Tinkerr/wiki/Browse-Activity)
 * [Element Activity](https://github.com/swood456/Tinkerr/wiki/Element-Activity)
+
+# Database
+* Database setup
+* Database add and search functions
