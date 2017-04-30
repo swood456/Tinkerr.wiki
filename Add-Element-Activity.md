@@ -1,0 +1,3 @@
+# Add Element Activity
+
+The activity where the user is able to create an element in the database. Currently, there are only 3 fields on the form, a name of an element, a description, and a rating. I am planning on adding more fields once I get all basic functionality finished throughout the rest of the app. Also, there is currently just a simple text prompt that appears on the screen when the user successfully adds in an element, and I am planning on having the app instead redirect you to the Element Display Activity.
