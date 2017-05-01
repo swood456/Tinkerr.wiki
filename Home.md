@@ -7,4 +7,4 @@
 
 # Database
 * [Database setup](https://github.com/swood456/Tinkerr/wiki/Database-Setup)
-* Database add and search functions
+* [Database add and search functions](https://github.com/swood456/Tinkerr/wiki/Database-Functions)
