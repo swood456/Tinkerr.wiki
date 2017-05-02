@@ -4,6 +4,7 @@ The database is a simple SQLite database with a fixed number of columns. The cur
 
 | Column Name | Type | Use |
 |:-----------:|:----:|:---:|
-| Name        | TEXT | element name |
+| Restaurant Name | TEXT | element name |
+| Food Name | TEXT | element name |
 | Description | TEXT | element description |
 | Rating      | FLOAT| element rating|
